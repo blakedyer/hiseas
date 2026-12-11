@@ -1,0 +1,455 @@
+{
+ "base": "https://www.hiseas.org/",
+ "photos": [
+  {
+   "source": "static/assets/images/cinema/cook-aerial-filmstrip.jpg",
+   "route": "assets/images/cinema/cook-aerial-filmstrip.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/27/2739e537283b8cac6d8028abd6aea673062ffb29bb043c21da799f29f80440e2.jpg",
+   "sha256": "2739e537283b8cac6d8028abd6aea673062ffb29bb043c21da799f29f80440e2",
+   "bytes": 108753,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/27/2739e537283b8cac6d8028abd6aea673062ffb29bb043c21da799f29f80440e2.jpg",
+   "web_sha256": "2739e537283b8cac6d8028abd6aea673062ffb29bb043c21da799f29f80440e2",
+   "web_bytes": 108753
+  },
+  {
+   "source": "static/assets/images/cinema/cook-field-coast-poster.jpg",
+   "route": "assets/images/cinema/cook-field-coast-poster.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/79/79e3b0b424ff9d36f83a2b96bd03cfc9e4e6c659c2b1b4ada16801600dc622bb.jpg",
+   "sha256": "79e3b0b424ff9d36f83a2b96bd03cfc9e4e6c659c2b1b4ada16801600dc622bb",
+   "bytes": 235047,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/79/79e3b0b424ff9d36f83a2b96bd03cfc9e4e6c659c2b1b4ada16801600dc622bb.jpg",
+   "web_sha256": "79e3b0b424ff9d36f83a2b96bd03cfc9e4e6c659c2b1b4ada16801600dc622bb",
+   "web_bytes": 235047
+  },
+  {
+   "source": "static/assets/images/cinema/cook-islands-news-reel.jpg",
+   "route": "assets/images/cinema/cook-islands-news-reel.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/f7/f720e1e2914f864a8b7245ee90857c4c2166aa7fef00543c709078ee9221bf0d.jpg",
+   "sha256": "f720e1e2914f864a8b7245ee90857c4c2166aa7fef00543c709078ee9221bf0d",
+   "bytes": 96572,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/f7/f720e1e2914f864a8b7245ee90857c4c2166aa7fef00543c709078ee9221bf0d.jpg",
+   "web_sha256": "f720e1e2914f864a8b7245ee90857c4c2166aa7fef00543c709078ee9221bf0d",
+   "web_bytes": 96572
+  },
+  {
+   "source": "static/assets/images/cinema/cook-makatea-aerial-poster.jpg",
+   "route": "assets/images/cinema/cook-makatea-aerial-poster.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/2e/2ec5879272b7f6a87c29957b49df8cecedfd8307f29121dcc9e4338d23d7adea.jpg",
+   "sha256": "2ec5879272b7f6a87c29957b49df8cecedfd8307f29121dcc9e4338d23d7adea",
+   "bytes": 234392,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/2e/2ec5879272b7f6a87c29957b49df8cecedfd8307f29121dcc9e4338d23d7adea.jpg",
+   "web_sha256": "2ec5879272b7f6a87c29957b49df8cecedfd8307f29121dcc9e4338d23d7adea",
+   "web_bytes": 234392
+  },
+  {
+   "source": "static/assets/images/cinema/cook-makatea-aerial.jpg",
+   "route": "assets/images/cinema/cook-makatea-aerial.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/6e/6e98605c9d1a4de7fabe64114888fbfa82fb1437b6e81303b00887d566bbf566.jpg",
+   "sha256": "6e98605c9d1a4de7fabe64114888fbfa82fb1437b6e81303b00887d566bbf566",
+   "bytes": 366455,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/6e/6e98605c9d1a4de7fabe64114888fbfa82fb1437b6e81303b00887d566bbf566.jpg",
+   "web_sha256": "6e98605c9d1a4de7fabe64114888fbfa82fb1437b6e81303b00887d566bbf566",
+   "web_bytes": 366455
+  },
+  {
+   "source": "static/assets/images/cinema/cook-makatea-ground.jpg",
+   "route": "assets/images/cinema/cook-makatea-ground.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/9d/9d84beb23286cc6b8227ec0950fb92876787ccb3cf399b4ab76d82b9c6568b0e.jpg",
+   "sha256": "9d84beb23286cc6b8227ec0950fb92876787ccb3cf399b4ab76d82b9c6568b0e",
+   "bytes": 598689,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/a8/a807696b43ec546c573c50491e86c5ec891d81794d4841a8ba0dd395a1d29d65.jpg",
+   "web_sha256": "a807696b43ec546c573c50491e86c5ec891d81794d4841a8ba0dd395a1d29d65",
+   "web_bytes": 450446
+  },
+  {
+   "source": "static/assets/images/cinema/cook-reef-filmstrip.jpg",
+   "route": "assets/images/cinema/cook-reef-filmstrip.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/21/2140849dbf44d73b19908df13f0d9d386ccc271c4aac0128cc524e51e0f06d18.jpg",
+   "sha256": "2140849dbf44d73b19908df13f0d9d386ccc271c4aac0128cc524e51e0f06d18",
+   "bytes": 66186,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/21/2140849dbf44d73b19908df13f0d9d386ccc271c4aac0128cc524e51e0f06d18.jpg",
+   "web_sha256": "2140849dbf44d73b19908df13f0d9d386ccc271c4aac0128cc524e51e0f06d18",
+   "web_bytes": 66186
+  },
+  {
+   "source": "static/assets/images/cinema/cook-reef-hero.jpg",
+   "route": "assets/images/cinema/cook-reef-hero.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/cb/cbfc048619cccc4e8de2b2cf31773f9436bd9fb4ce0fef11e54cd7bf53777389.jpg",
+   "sha256": "cbfc048619cccc4e8de2b2cf31773f9436bd9fb4ce0fef11e54cd7bf53777389",
+   "bytes": 313620,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/cb/cbfc048619cccc4e8de2b2cf31773f9436bd9fb4ce0fef11e54cd7bf53777389.jpg",
+   "web_sha256": "cbfc048619cccc4e8de2b2cf31773f9436bd9fb4ce0fef11e54cd7bf53777389",
+   "web_bytes": 313620
+  },
+  {
+   "source": "static/assets/images/cook-field/coral-texture.jpg",
+   "route": "assets/images/cook-field/coral-texture.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/2a/2ac7b5d46cf5a01da573ff8665ccacd1ea1c7819ee2c86b429c853b609534b3c.jpg",
+   "sha256": "2ac7b5d46cf5a01da573ff8665ccacd1ea1c7819ee2c86b429c853b609534b3c",
+   "bytes": 414573,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/44/442076af963bc9deca4638ba851e0de04c074827bb7de2ca13af173985211f6c.jpg",
+   "web_sha256": "442076af963bc9deca4638ba851e0de04c074827bb7de2ca13af173985211f6c",
+   "web_bytes": 414621
+  },
+  {
+   "source": "static/assets/images/cook-field/geochem-sample-scale.jpg",
+   "route": "assets/images/cook-field/geochem-sample-scale.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/74/7452cdb57247b52029ced883835063edd05ab0100c29a4575eda67eabcd3a6b0.jpg",
+   "sha256": "7452cdb57247b52029ced883835063edd05ab0100c29a4575eda67eabcd3a6b0",
+   "bytes": 381584,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/74/7452cdb57247b52029ced883835063edd05ab0100c29a4575eda67eabcd3a6b0.jpg",
+   "web_sha256": "7452cdb57247b52029ced883835063edd05ab0100c29a4575eda67eabcd3a6b0",
+   "web_bytes": 381584
+  },
+  {
+   "source": "static/assets/images/cook-field/makatea-overhang-team.jpg",
+   "route": "assets/images/cook-field/makatea-overhang-team.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/bf/bf45f448e95c26f201f1c612083eea63c7ef2ed59f6295a45da1cd710a28cf65.jpg",
+   "sha256": "bf45f448e95c26f201f1c612083eea63c7ef2ed59f6295a45da1cd710a28cf65",
+   "bytes": 350125,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/bf/bf45f448e95c26f201f1c612083eea63c7ef2ed59f6295a45da1cd710a28cf65.jpg",
+   "web_sha256": "bf45f448e95c26f201f1c612083eea63c7ef2ed59f6295a45da1cd710a28cf65",
+   "web_bytes": 350125
+  },
+  {
+   "source": "static/assets/images/cook-field/makatea-person-scale.jpg",
+   "route": "assets/images/cook-field/makatea-person-scale.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/8f/8fb13c1592405e1d9d605dbd98ccdceacc19ca993a64707dea7cdffe714bc548.jpg",
+   "sha256": "8fb13c1592405e1d9d605dbd98ccdceacc19ca993a64707dea7cdffe714bc548",
+   "bytes": 555164,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/bb/bbf32debe22801e3948cd4de9afbc0067eb35adeffeb9a02d72ffce04752156a.jpg",
+   "web_sha256": "bbf32debe22801e3948cd4de9afbc0067eb35adeffeb9a02d72ffce04752156a",
+   "web_bytes": 537195
+  },
+  {
+   "source": "static/assets/images/cook-field/reef-cliff-blue-sky.jpg",
+   "route": "assets/images/cook-field/reef-cliff-blue-sky.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/84/849a17148bac55f1b9022ee31604250da33528cea6fad33fc782d20d7284c7be.jpg",
+   "sha256": "849a17148bac55f1b9022ee31604250da33528cea6fad33fc782d20d7284c7be",
+   "bytes": 257689,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/84/849a17148bac55f1b9022ee31604250da33528cea6fad33fc782d20d7284c7be.jpg",
+   "web_sha256": "849a17148bac55f1b9022ee31604250da33528cea6fad33fc782d20d7284c7be",
+   "web_bytes": 257689
+  },
+  {
+   "source": "static/assets/images/cook-field/team-gps-ridge.jpg",
+   "route": "assets/images/cook-field/team-gps-ridge.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/3a/3ad72119b818bf7d1a4eb328f8fd386aeede2009923e88d94605fbcf6c6f11a7.jpg",
+   "sha256": "3ad72119b818bf7d1a4eb328f8fd386aeede2009923e88d94605fbcf6c6f11a7",
+   "bytes": 246786,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/3a/3ad72119b818bf7d1a4eb328f8fd386aeede2009923e88d94605fbcf6c6f11a7.jpg",
+   "web_sha256": "3ad72119b818bf7d1a4eb328f8fd386aeede2009923e88d94605fbcf6c6f11a7",
+   "web_bytes": 246786
+  },
+  {
+   "source": "static/assets/images/cook-field/team-landscape-traverse.jpg",
+   "route": "assets/images/cook-field/team-landscape-traverse.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/b6/b694750609a3706a054581d19222bd0c93d3e09658fd4a767ced2ab73428406e.jpg",
+   "sha256": "b694750609a3706a054581d19222bd0c93d3e09658fd4a767ced2ab73428406e",
+   "bytes": 505584,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/2b/2bcacff643589d0020b042513f556f5f3adee025239db9aef4740b94a5eef23e.jpg",
+   "web_sha256": "2bcacff643589d0020b042513f556f5f3adee025239db9aef4740b94a5eef23e",
+   "web_bytes": 488087
+  },
+  {
+   "source": "static/assets/images/cook-field/team-reef-flat.jpg",
+   "route": "assets/images/cook-field/team-reef-flat.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/7b/7bbf637aa69818c76a545bc9beeef2209f264abf8e269342cd1f1861d2a7a88a.jpg",
+   "sha256": "7bbf637aa69818c76a545bc9beeef2209f264abf8e269342cd1f1861d2a7a88a",
+   "bytes": 446526,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/30/301d370459434bba90252ed05ef9f5f68de150fc42f566f998f4f9e390752511.jpg",
+   "web_sha256": "301d370459434bba90252ed05ef9f5f68de150fc42f566f998f4f9e390752511",
+   "web_bytes": 446443
+  },
+  {
+   "source": "static/assets/images/cook-islands/hs107-coastal-setting.jpg",
+   "route": "assets/images/cook-islands/hs107-coastal-setting.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/3c/3c16681b75481178e3a0d7228d2151e2f635b77c1a5d53899c1e99735558105c.jpg",
+   "sha256": "3c16681b75481178e3a0d7228d2151e2f635b77c1a5d53899c1e99735558105c",
+   "bytes": 651384,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/e2/e2188211668cf1da86cbb9885f4f8dcedf527736600f13ab7aed3cd25833f9ed.jpg",
+   "web_sha256": "e2188211668cf1da86cbb9885f4f8dcedf527736600f13ab7aed3cd25833f9ed",
+   "web_bytes": 566010
+  },
+  {
+   "source": "static/assets/images/cook-islands/overview-hero.jpg",
+   "route": "assets/images/cook-islands/overview-hero.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/a1/a14449e5588d8af228f8cf796d725360eb6bcce1bf54ba326ab3328911efd60a.jpg",
+   "sha256": "a14449e5588d8af228f8cf796d725360eb6bcce1bf54ba326ab3328911efd60a",
+   "bytes": 432320,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/41/41d52ea3e3b15c6547557914e6bf8ecf8b6f44af4aa664c2768ca1f6b1ddf162.jpg",
+   "web_sha256": "41d52ea3e3b15c6547557914e6bf8ecf8b6f44af4aa664c2768ca1f6b1ddf162",
+   "web_bytes": 256822
+  },
+  {
+   "source": "static/assets/images/current-site/03-997266_779efbddca9146eaa15af6af11f5c8cf~mv2.png",
+   "route": "assets/images/current-site/03-997266_779efbddca9146eaa15af6af11f5c8cf~mv2.png",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/ae/ae6835177b70931c3f668399388a5bfb9781d7c7c032162c63a66bab3ceea1e1.png",
+   "sha256": "ae6835177b70931c3f668399388a5bfb9781d7c7c032162c63a66bab3ceea1e1",
+   "bytes": 2706840,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/a1/a196ac1bf0597398ef91e63b6669c5ecb63524cd1e890920d06c877af9d01ec8.png",
+   "web_sha256": "a196ac1bf0597398ef91e63b6669c5ecb63524cd1e890920d06c877af9d01ec8",
+   "web_bytes": 1888909
+  },
+  {
+   "source": "static/assets/images/current-site/04-997266_5bfee2b36c31401ba6b8f7fc0924a2f0~mv2.jpg",
+   "route": "assets/images/current-site/04-997266_5bfee2b36c31401ba6b8f7fc0924a2f0~mv2.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/80/80402c4977c7d691d804e0f12081fab262b7ec723c6977a4ae72c7b8ca92f677.jpg",
+   "sha256": "80402c4977c7d691d804e0f12081fab262b7ec723c6977a4ae72c7b8ca92f677",
+   "bytes": 1256666,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/b3/b37f37e6ede23066465472f83e70a5c3f0a2539464d64acc373b747cba6f0723.jpg",
+   "web_sha256": "b37f37e6ede23066465472f83e70a5c3f0a2539464d64acc373b747cba6f0723",
+   "web_bytes": 112317
+  },
+  {
+   "source": "static/assets/images/current-site/05-997266_d4066c3f735a4db395c9b595a7cca12e~mv2.png",
+   "route": "assets/images/current-site/05-997266_d4066c3f735a4db395c9b595a7cca12e~mv2.png",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/ce/cee223435362fad8002962786acd36ae2bc885cf325541854f8adab1afbb5584.png",
+   "sha256": "cee223435362fad8002962786acd36ae2bc885cf325541854f8adab1afbb5584",
+   "bytes": 1393475,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/1d/1d2da966879fc8fc82f5b0019389cb64db10bb30d7478ad0442ad40b899d4f6a.png",
+   "web_sha256": "1d2da966879fc8fc82f5b0019389cb64db10bb30d7478ad0442ad40b899d4f6a",
+   "web_bytes": 1112459
+  },
+  {
+   "source": "static/assets/images/current-site/06-997266_fa5c8d0c2b314227b046323cbc31fece~mv2.png",
+   "route": "assets/images/current-site/06-997266_fa5c8d0c2b314227b046323cbc31fece~mv2.png",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/c4/c4e57fd161a23a907890093b6c32f6bc74f23a438378fc6698ff02c02099808a.png",
+   "sha256": "c4e57fd161a23a907890093b6c32f6bc74f23a438378fc6698ff02c02099808a",
+   "bytes": 308316,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/c4/c4e57fd161a23a907890093b6c32f6bc74f23a438378fc6698ff02c02099808a.png",
+   "web_sha256": "c4e57fd161a23a907890093b6c32f6bc74f23a438378fc6698ff02c02099808a",
+   "web_bytes": 308316
+  },
+  {
+   "source": "static/assets/images/current-site/07-997266_5c38b409875441f6af8ea7dcc7a602f2~mv2.png",
+   "route": "assets/images/current-site/07-997266_5c38b409875441f6af8ea7dcc7a602f2~mv2.png",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/57/572e1200413f7f348c0fb74364ac48c56492c4e050fb9543574252c0da2f2ffa.png",
+   "sha256": "572e1200413f7f348c0fb74364ac48c56492c4e050fb9543574252c0da2f2ffa",
+   "bytes": 606706,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/9b/9b254b591a193ce202d2ab1819638ea6eae2562e7e63fb07ab84dc082e74d99f.png",
+   "web_sha256": "9b254b591a193ce202d2ab1819638ea6eae2562e7e63fb07ab84dc082e74d99f",
+   "web_bytes": 544983
+  },
+  {
+   "source": "static/assets/images/current-site/08-997266_ef195d9e87084f4187d9bdfb06d2910c~mv2.jpg",
+   "route": "assets/images/current-site/08-997266_ef195d9e87084f4187d9bdfb06d2910c~mv2.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/74/7429f32bb781e8064aa9e2ebbec81de1107ea6c20ad933086c3379f63af19664.jpg",
+   "sha256": "7429f32bb781e8064aa9e2ebbec81de1107ea6c20ad933086c3379f63af19664",
+   "bytes": 2233247,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/a4/a4abfc4cf30cdf977a75416ca4f16fb1420526b121ae46ba2220dcbaa3d4c39f.jpg",
+   "web_sha256": "a4abfc4cf30cdf977a75416ca4f16fb1420526b121ae46ba2220dcbaa3d4c39f",
+   "web_bytes": 217622
+  },
+  {
+   "source": "static/assets/images/current-site/09-997266_ca0625dc95894edc9e5cee1f405ee3cd~mv2.jpg",
+   "route": "assets/images/current-site/09-997266_ca0625dc95894edc9e5cee1f405ee3cd~mv2.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/62/6207ffb27315aa567854851949a2b84805a21c2ea7f8c0b7348aa040f50b3699.jpg",
+   "sha256": "6207ffb27315aa567854851949a2b84805a21c2ea7f8c0b7348aa040f50b3699",
+   "bytes": 106233,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/62/6207ffb27315aa567854851949a2b84805a21c2ea7f8c0b7348aa040f50b3699.jpg",
+   "web_sha256": "6207ffb27315aa567854851949a2b84805a21c2ea7f8c0b7348aa040f50b3699",
+   "web_bytes": 106233
+  },
+  {
+   "source": "static/assets/images/current-site/10-997266_03bcf91fe70f40728ec4a650df4a4cde~mv2.jpg",
+   "route": "assets/images/current-site/10-997266_03bcf91fe70f40728ec4a650df4a4cde~mv2.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/d7/d7d00186372b02700a3b2983b3ee1db7788a484894ec7d085e2a0c11fc890d39.jpg",
+   "sha256": "d7d00186372b02700a3b2983b3ee1db7788a484894ec7d085e2a0c11fc890d39",
+   "bytes": 80026,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/d7/d7d00186372b02700a3b2983b3ee1db7788a484894ec7d085e2a0c11fc890d39.jpg",
+   "web_sha256": "d7d00186372b02700a3b2983b3ee1db7788a484894ec7d085e2a0c11fc890d39",
+   "web_bytes": 80026
+  },
+  {
+   "source": "static/assets/images/current-site/11-997266_a1bb06023de14f9eadc0643e4a46c03e~mv2.png",
+   "route": "assets/images/current-site/11-997266_a1bb06023de14f9eadc0643e4a46c03e~mv2.png",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/a3/a3f5a707f239bbadbf6af5e686878ec3eb5a81d8a8ac55f75967bcd4eb1a9377.png",
+   "sha256": "a3f5a707f239bbadbf6af5e686878ec3eb5a81d8a8ac55f75967bcd4eb1a9377",
+   "bytes": 1555646,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/43/43c89c0d7c52fc99741ad7fbdbc754d439c97fd58c63ade11341a94f58ee437c.png",
+   "web_sha256": "43c89c0d7c52fc99741ad7fbdbc754d439c97fd58c63ade11341a94f58ee437c",
+   "web_bytes": 1288503
+  },
+  {
+   "source": "static/assets/images/current-site/12-997266_3c9d79a247fa46948f939ea6c98cf19f~mv2.jpg",
+   "route": "assets/images/current-site/12-997266_3c9d79a247fa46948f939ea6c98cf19f~mv2.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/23/23395112385e9df38131fd2aa1694568118277bb5572a16628312674e78222f4.jpg",
+   "sha256": "23395112385e9df38131fd2aa1694568118277bb5572a16628312674e78222f4",
+   "bytes": 17981,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/23/23395112385e9df38131fd2aa1694568118277bb5572a16628312674e78222f4.jpg",
+   "web_sha256": "23395112385e9df38131fd2aa1694568118277bb5572a16628312674e78222f4",
+   "web_bytes": 17981
+  },
+  {
+   "source": "static/assets/images/current-site/13-997266_f27043108fbd4848ac6d3678328b85c8~mv2.jpg",
+   "route": "assets/images/current-site/13-997266_f27043108fbd4848ac6d3678328b85c8~mv2.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/c3/c36e0a94c323ec0b063a85095b950a68fbaccfd85084178eaf86db66a2aba563.jpg",
+   "sha256": "c36e0a94c323ec0b063a85095b950a68fbaccfd85084178eaf86db66a2aba563",
+   "bytes": 51785,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/c3/c36e0a94c323ec0b063a85095b950a68fbaccfd85084178eaf86db66a2aba563.jpg",
+   "web_sha256": "c36e0a94c323ec0b063a85095b950a68fbaccfd85084178eaf86db66a2aba563",
+   "web_bytes": 51785
+  },
+  {
+   "source": "static/assets/images/current-site/14-997266_fa42f1dc9d27475abebcb53e48d63970~mv2.jpg",
+   "route": "assets/images/current-site/14-997266_fa42f1dc9d27475abebcb53e48d63970~mv2.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/f9/f9a19433706979bfb8cc2827aa558044e004b4836459ea7f3775d18e48869859.jpg",
+   "sha256": "f9a19433706979bfb8cc2827aa558044e004b4836459ea7f3775d18e48869859",
+   "bytes": 1342860,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/fe/fef3f6e080fd79950c8d38e9a865556c604efa00fd7d26a12237f1a7c81ffce5.jpg",
+   "web_sha256": "fef3f6e080fd79950c8d38e9a865556c604efa00fd7d26a12237f1a7c81ffce5",
+   "web_bytes": 404414
+  },
+  {
+   "source": "static/assets/images/current-site/anna-chen.jpg",
+   "route": "assets/images/current-site/anna-chen.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/2d/2d35bd08a0bf8f57ed152a8cc33b09ab9ce6791593aaa86533e39a272bd975e3.jpg",
+   "sha256": "2d35bd08a0bf8f57ed152a8cc33b09ab9ce6791593aaa86533e39a272bd975e3",
+   "bytes": 140565,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/2d/2d35bd08a0bf8f57ed152a8cc33b09ab9ce6791593aaa86533e39a272bd975e3.jpg",
+   "web_sha256": "2d35bd08a0bf8f57ed152a8cc33b09ab9ce6791593aaa86533e39a272bd975e3",
+   "web_bytes": 140565
+  },
+  {
+   "source": "static/assets/images/current-site/lisa-oelkers.webp",
+   "route": "assets/images/current-site/lisa-oelkers.webp",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/3b/3b0f1cf9ff7b3fe32f9d304314caee461a0f630454bd68d8f24f6163246fcbf4.webp",
+   "sha256": "3b0f1cf9ff7b3fe32f9d304314caee461a0f630454bd68d8f24f6163246fcbf4",
+   "bytes": 12482,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/3b/3b0f1cf9ff7b3fe32f9d304314caee461a0f630454bd68d8f24f6163246fcbf4.webp",
+   "web_sha256": "3b0f1cf9ff7b3fe32f9d304314caee461a0f630454bd68d8f24f6163246fcbf4",
+   "web_bytes": 12482
+  },
+  {
+   "source": "static/assets/images/current-site/maureen-raymo.webp",
+   "route": "assets/images/current-site/maureen-raymo.webp",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/82/82edb001c313a772b800ff033ea68cb19b8f2872d85ab61bc11a1e99e4ebaf3f.webp",
+   "sha256": "82edb001c313a772b800ff033ea68cb19b8f2872d85ab61bc11a1e99e4ebaf3f",
+   "bytes": 13092,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/82/82edb001c313a772b800ff033ea68cb19b8f2872d85ab61bc11a1e99e4ebaf3f.webp",
+   "web_sha256": "82edb001c313a772b800ff033ea68cb19b8f2872d85ab61bc11a1e99e4ebaf3f",
+   "web_bytes": 13092
+  },
+  {
+   "source": "static/assets/images/field-cook-islands-makatea.jpg",
+   "route": "assets/images/field-cook-islands-makatea.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/c0/c06dbb872094bbbb14a3bdeb48043eddcf60264e6350d77cedc0b8ec1cc28a96.jpg",
+   "sha256": "c06dbb872094bbbb14a3bdeb48043eddcf60264e6350d77cedc0b8ec1cc28a96",
+   "bytes": 466374,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/c6/c639efebf9e07b04d4a6d4a91ebcdaad711eff39ac7dfe739b47ac05370d8483.jpg",
+   "web_sha256": "c639efebf9e07b04d4a6d4a91ebcdaad711eff39ac7dfe739b47ac05370d8483",
+   "web_bytes": 426204
+  },
+  {
+   "source": "static/assets/images/field-hawaii.jpg",
+   "route": "assets/images/field-hawaii.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/thumb/2023/06/10/20230610-114237-3f8487013882-30e1f8c71e4c.jpg",
+   "sha256": "7847e914d00176016a19027134ca8a8e11da6c91b6d92dd73a12673a886fc7a0",
+   "bytes": 313607,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/thumb/2023/06/10/20230610-114237-3f8487013882-30e1f8c71e4c.jpg",
+   "web_sha256": "7847e914d00176016a19027134ca8a8e11da6c91b6d92dd73a12673a886fc7a0",
+   "web_bytes": 313607
+  },
+  {
+   "source": "static/assets/images/field-oahu-molokai.jpg",
+   "route": "assets/images/field-oahu-molokai.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/9a/9a3b52d926ad70bbcc74a965c2a0512f8d56b4aefd852639f16334da293b2ddd.jpg",
+   "sha256": "9a3b52d926ad70bbcc74a965c2a0512f8d56b4aefd852639f16334da293b2ddd",
+   "bytes": 591719,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/1f/1f7c84ae2ccd59a4af484d10c9b7ee538f720b3d52ef0911909fed0348b1cd60.jpg",
+   "web_sha256": "1f7c84ae2ccd59a4af484d10c9b7ee538f720b3d52ef0911909fed0348b1cd60",
+   "web_bytes": 485204
+  },
+  {
+   "source": "static/assets/images/field-san-andres.jpg",
+   "route": "assets/images/field-san-andres.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/38/38c6bbd8013e1f61ea75db9a4e36f8b0b290f2ff5c4d6d79782f0e519285d558.jpg",
+   "sha256": "38c6bbd8013e1f61ea75db9a4e36f8b0b290f2ff5c4d6d79782f0e519285d558",
+   "bytes": 523545,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/a5/a5979688cea71ab96b4791a5ec54d7ce1cc84cb5d0d860ffd31363ed08bcb5dc.jpg",
+   "web_sha256": "a5979688cea71ab96b4791a5ec54d7ce1cc84cb5d0d860ffd31363ed08bcb5dc",
+   "web_bytes": 305301
+  },
+  {
+   "source": "static/assets/images/hero/hero-poster-20260601-223350.jpg",
+   "route": "assets/images/hero/hero-poster-20260601-223350.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/5d/5d2e6bf1a200cc9fb6e9559a8452d56ef4bda27480c2b071fe98b52ed46aa2d0.jpg",
+   "sha256": "5d2e6bf1a200cc9fb6e9559a8452d56ef4bda27480c2b071fe98b52ed46aa2d0",
+   "bytes": 1508363,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/88/8820aa735b9273fe5e44253b893038752056e95a50d6dd7fca3890874852e42d.jpg",
+   "web_sha256": "8820aa735b9273fe5e44253b893038752056e95a50d6dd7fca3890874852e42d",
+   "web_bytes": 327556
+  },
+  {
+   "source": "static/assets/images/outreach/school-visits/cook-islands-school-visit-01.jpg",
+   "route": "assets/images/outreach/school-visits/cook-islands-school-visit-01.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/4c/4ce65b8b8d9fe3e4f22ae0c15e3bb86e1f44261775629cc0670905633eba1fcf.jpg",
+   "sha256": "4ce65b8b8d9fe3e4f22ae0c15e3bb86e1f44261775629cc0670905633eba1fcf",
+   "bytes": 265240,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/4c/4ce65b8b8d9fe3e4f22ae0c15e3bb86e1f44261775629cc0670905633eba1fcf.jpg",
+   "web_sha256": "4ce65b8b8d9fe3e4f22ae0c15e3bb86e1f44261775629cc0670905633eba1fcf",
+   "web_bytes": 265240
+  },
+  {
+   "source": "static/assets/images/outreach/school-visits/cook-islands-school-visit-02.jpg",
+   "route": "assets/images/outreach/school-visits/cook-islands-school-visit-02.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/38/38826481231af77abb5d1a8a73b74b894c61abe726007c41a593b82579a64a76.jpg",
+   "sha256": "38826481231af77abb5d1a8a73b74b894c61abe726007c41a593b82579a64a76",
+   "bytes": 101864,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/38/38826481231af77abb5d1a8a73b74b894c61abe726007c41a593b82579a64a76.jpg",
+   "web_sha256": "38826481231af77abb5d1a8a73b74b894c61abe726007c41a593b82579a64a76",
+   "web_bytes": 101864
+  },
+  {
+   "source": "static/assets/images/outreach/school-visits/cook-islands-school-visit-03.jpg",
+   "route": "assets/images/outreach/school-visits/cook-islands-school-visit-03.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/80/80cf6fdd0c334e3f476143c3fb532965ef5aaf8ae5ea8f3a2b711c690cb0a50f.jpg",
+   "sha256": "80cf6fdd0c334e3f476143c3fb532965ef5aaf8ae5ea8f3a2b711c690cb0a50f",
+   "bytes": 197973,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/80/80cf6fdd0c334e3f476143c3fb532965ef5aaf8ae5ea8f3a2b711c690cb0a50f.jpg",
+   "web_sha256": "80cf6fdd0c334e3f476143c3fb532965ef5aaf8ae5ea8f3a2b711c690cb0a50f",
+   "web_bytes": 197973
+  },
+  {
+   "source": "static/assets/images/outreach/school-visits/cook-islands-school-visit-04.jpg",
+   "route": "assets/images/outreach/school-visits/cook-islands-school-visit-04.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/c1/c18b9474f376c1fe9203bafb5fc669e904272ceca2bc79992ecb3749bad6c7d8.jpg",
+   "sha256": "c18b9474f376c1fe9203bafb5fc669e904272ceca2bc79992ecb3749bad6c7d8",
+   "bytes": 142321,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/c1/c18b9474f376c1fe9203bafb5fc669e904272ceca2bc79992ecb3749bad6c7d8.jpg",
+   "web_sha256": "c18b9474f376c1fe9203bafb5fc669e904272ceca2bc79992ecb3749bad6c7d8",
+   "web_bytes": 142321
+  },
+  {
+   "source": "static/assets/images/publications/dean-et-al-2026-figure-2.png",
+   "route": "assets/images/publications/dean-et-al-2026-figure-2.png",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/e5/e5744cee2fdfc1a30c86f7a5f5f66ae480ff105ff20cd9e4c554c734c9f0feb9.png",
+   "sha256": "e5744cee2fdfc1a30c86f7a5f5f66ae480ff105ff20cd9e4c554c734c9f0feb9",
+   "bytes": 745270,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/1d/1dc43e625979682f0ce3488dba1ba6edad6fdaa464df04b1ea8505342a53701e.png",
+   "web_sha256": "1dc43e625979682f0ce3488dba1ba6edad6fdaa464df04b1ea8505342a53701e",
+   "web_bytes": 727369
+  },
+  {
+   "source": "static/assets/images/outreach/coverage-1.jpg",
+   "route": "assets/images/outreach/coverage-1.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/69/69b20780de7fa12fc33f64a7fa73b9001604539f6b8e655ca656ff84d0380fbf.jpg",
+   "sha256": "69b20780de7fa12fc33f64a7fa73b9001604539f6b8e655ca656ff84d0380fbf",
+   "bytes": 127425,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/69/69b20780de7fa12fc33f64a7fa73b9001604539f6b8e655ca656ff84d0380fbf.jpg",
+   "web_sha256": "69b20780de7fa12fc33f64a7fa73b9001604539f6b8e655ca656ff84d0380fbf",
+   "web_bytes": 127425
+  },
+  {
+   "source": "static/assets/images/outreach/coverage-2.jpg",
+   "route": "assets/images/outreach/coverage-2.jpg",
+   "url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/00/0030e1e214f9100a2e1e27fd447bfe754b6a9500d6a6f7ea65a3fad8570eae4e.jpg",
+   "sha256": "0030e1e214f9100a2e1e27fd447bfe754b6a9500d6a6f7ea65a3fad8570eae4e",
+   "bytes": 74160,
+   "web_url": "https://earth-history-uvic.s3.us-west-004.backblazeb2.com/web/photo-system/v1/repository-media/sha256/00/0030e1e214f9100a2e1e27fd447bfe754b6a9500d6a6f7ea65a3fad8570eae4e.jpg",
+   "web_sha256": "0030e1e214f9100a2e1e27fd447bfe754b6a9500d6a6f7ea65a3fad8570eae4e",
+   "web_bytes": 74160
+  }
+ ]
+}
